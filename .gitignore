@@ -1,0 +1,21 @@
+# MATLAB autosave/temp
+*.asv
+*.m~
+*.mlx.autosave
+
+# MATLAB build/generated folders
+slprj/
+codegen/
+resources/project/
+
+# Data and outputs
+*.mat
+*.fig
+*.png
+*.jpg
+*.csv
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
+*~
